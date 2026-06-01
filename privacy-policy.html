@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy – EcomEasy Meesho Autolisting Tool</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #333;
+      line-height: 1.7;
+    }
+    h1 { font-size: 28px; color: #111; }
+    h2 { font-size: 20px; color: #222; margin-top: 32px; }
+    p  { font-size: 15px; }
+    ul { font-size: 15px; padding-left: 20px; }
+    a  { color: #1a73e8; }
+    .updated { color: #777; font-size: 14px; }
+  </style>
+</head>
+<body>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: May 30, 2026</p>
+
+  <p>
+    This Privacy Policy describes how <strong>EcomEasy Meesho Autolisting Tool</strong>
+    ("the Extension", "we", "our") collects, uses, and protects information when you use
+    our Chrome browser extension.
+  </p>
+
+  <h2>1. Information We Collect</h2>
+  <p>The Extension collects and stores the following data locally on your device:</p>
+  <ul>
+    <li><strong>License Key:</strong> Used to verify your paid subscription and activate the extension.</li>
+    <li><strong>Groq API Key:</strong> Used to generate AI-powered product titles and descriptions via the Groq API.</li>
+    <li><strong>Device Identifier:</strong> A unique ID generated using Chrome's identity API to bind your license key to your device and prevent unauthorized sharing.</li>
+    <li><strong>Product Form Data (Profiles):</strong> Product listing details (such as titles, descriptions, sizes, prices) that you choose to save as reusable profiles for autofill purposes.</li>
+  </ul>
+
+  <h2>2. How We Use Your Information</h2>
+  <ul>
+    <li>To verify your license and activate the extension's features.</li>
+    <li>To autofill product listing forms on <a href="https://supplier.meesho.com" target="_blank">supplier.meesho.com</a> on your behalf.</li>
+    <li>To generate SEO-optimized product titles and descriptions using the Groq AI API.</li>
+    <li>To prevent a single license key from being used on multiple devices simultaneously.</li>
+  </ul>
+
+  <h2>3. Data Storage</h2>
+  <p>
+    All data (license key, API key, and saved profiles) is stored locally on your device
+    using Chrome's built-in <code>chrome.storage</code> API. We do not store your personal
+    data on our servers, except for license key validation which is verified against our
+    secure database (Supabase) to check validity, expiry, and device binding.
+  </p>
+
+  <h2>4. Data Sharing</h2>
+  <p>We do not sell, rent, or share your personal data with any third parties, except:</p>
+  <ul>
+    <li><strong>Groq API:</strong> Your product-related prompts are sent to Groq's API to generate titles/descriptions. Please refer to <a href="https://groq.com/privacy-policy/" target="_blank">Groq's Privacy Policy</a> for their data handling practices.</li>
+    <li><strong>Supabase:</strong> Your license key and device ID are verified against our Supabase database for activation purposes only.</li>
+  </ul>
+
+  <h2>5. Permissions Used</h2>
+  <ul>
+    <li><strong>storage:</strong> To save your license key and API key locally between sessions.</li>
+    <li><strong>activeTab:</strong> To read and fill form fields on the active Meesho supplier tab only.</li>
+    <li><strong>scripting:</strong> To inject the autofill logic into the Meesho supplier page.</li>
+    <li><strong>identity:</strong> To generate a unique device identifier for license verification.</li>
+    <li><strong>Host permission (supplier.meesho.com):</strong> To interact with the product listing form on the Meesho supplier dashboard.</li>
+    <li><strong>Host permission (supabase.co):</strong> To verify your license key against our database.</li>
+  </ul>
+
+  <h2>6. Data Retention</h2>
+  <p>
+    Data stored locally on your device remains until you uninstall the extension or manually
+    clear it. License records in our database are retained for the duration of your subscription.
+  </p>
+
+  <h2>7. Children's Privacy</h2>
+  <p>
+    This Extension is not directed at children under the age of 13. We do not knowingly
+    collect personal information from children.
+  </p>
+
+  <h2>8. Changes to This Policy</h2>
+  <p>
+    We may update this Privacy Policy from time to time. Any changes will be reflected on
+    this page with an updated date. Continued use of the Extension after changes constitutes
+    your acceptance of the updated policy.
+  </p>
+
+  <h2>9. Contact Us</h2>
+  <p>
+    If you have any questions about this Privacy Policy, please contact us at:<br/>
+    <strong>Email:</strong> <a href="mailto:support@ecomeasy.in">support@ecomeasy.in</a>
+  </p>
+
+</body>
+</html>
